@@ -1,5 +1,7 @@
 # Munshi
 
+> **Status:** Hackathon prototype, archived as a checkpoint. Start with [`CHECKPOINT.md`](./CHECKPOINT.md) to resume quickly.
+
 **Voice-first commitment tracker for kirana and wholesale shopkeepers.**
 
 A shopkeeper makes dozens of small promises a day — "Sharma ji ka 2 kg besan kal shaam", "Ramesh se Friday ₹4,000 lena hai." Munshi turns a Hinglish voice note into a tracked commitment, writes it to Google Tasks or Google Calendar, and sends a WhatsApp update to the customer. When stock runs low, it creates the restock task and the customer promise together.

@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Munshi — Pitch Deck</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f7f1e6;
+    color: #1f1a14;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+  }
+  .slide {
+    width: 1280px;
+    height: 720px;
+    padding: 64px 84px;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 92% 0%, rgba(217,102,43,.10), transparent 34%),
+      radial-gradient(circle at 0% 100%, rgba(47,107,79,.08), transparent 36%),
+      #f7f1e6;
+  }
+  .slide:last-child { page-break-after: auto; }
+  .kicker {
+    font-size: 15px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #8a7a66;
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-family: Georgia, "Noto Serif Devanagari", serif;
+    font-size: 76px;
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    margin: 0;
+  }
+  h2 {
+    font-family: Georgia, "Noto Serif Devanagari", serif;
+    font-size: 46px;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: 0 0 26px;
+  }
+  h3 { font-size: 22px; margin: 0 0 8px; }
+  p, li { font-size: 22px; line-height: 1.45; margin: 0 0 12px; }
+  ul { margin: 0; padding-left: 26px; }
+  li { margin-bottom: 9px; }
+  .muted { color: #8a7a66; }
+  .accent { color: #d9662b; }
+  .green { color: #2f6b4f; }
+  .row { display: flex; gap: 36px; align-items: flex-start; }
+  .col { flex: 1; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card {
+    background: #fffdf8;
+    border: 1px solid #e8dccb;
+    border-radius: 22px;
+    padding: 24px 26px;
+    box-shadow: 0 8px 24px rgba(31,26,20,.05);
+  }
+  .big { font-size: 42px; font-weight: 800; line-height: 1; }
+  .label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #8a7a66; font-weight: 700; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    border: 1px solid #e8dccb; border-radius: 999px;
+    padding: 7px 13px; font-size: 14px; font-weight: 600; color: #8a7a66;
+    background: rgba(255,253,248,.7); margin: 0 6px 8px 0;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 999px; background: #d9662b; display: inline-block; }
+  table { width: 100%; border-collapse: collapse; font-size: 17px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e8dccb; vertical-align: top; }
+  th { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #8a7a66; }
+  .footer { position: absolute; left: 84px; bottom: 34px; font-size: 12px; color: #8a7a66; letter-spacing: .08em; text-transform: uppercase; }
+  .page { position: absolute; right: 84px; bottom: 34px; font-size: 12px; color: #8a7a66; }
+  .hero-mark {
+    width: 54px; height: 54px; border-radius: 14px; background: #1f1a14; color: #f7f1e6;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 30px; margin-bottom: 28px;
+  }
+  .quote { font-family: Georgia, serif; font-size: 30px; line-height: 1.3; color: #1f1a14; }
+  .small { font-size: 15px; line-height: 1.45; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="hero-mark">M</div>
+  <p class="kicker">Wispr × Scaler · India Runs on Voice · Round 2</p>
+  <h1>Munshi</h1>
+  <p style="font-size:32px; margin-top:12px; max-width:900px;">The voice-first memory for a shopkeeper's promises.</p>
+  <p class="muted" style="font-size:20px; max-width:860px; margin-top:22px;">Speak a promise in Hinglish. Munshi remembers it, routes it to Google Tasks or Calendar, and makes sure the customer hears back before they have to call.</p>
+  <div style="margin-top:34px;">
+    <span class="pill"><span class="dot"></span>Voice-first</span>
+    <span class="pill">Google Tasks + Calendar</span>
+    <span class="pill">Stock-aware promises</span>
+    <span class="pill">Keyless demo</span>
+  </div>
+  <div class="footer">Munshi · prototype</div><div class="page">01</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">The problem</p>
+  <h2>A shop at 6 pm. One promise too many.</h2>
+  <div class="row">
+    <div class="col">
+      <p>Five customers at the counter. A delivery boy waiting. The phone ringing.</p>
+      <p>A regular customer asks for 2 kg besan. Out of stock.</p>
+      <p class="quote">“Kal shaam tak aa jayega.”</p>
+      <p>He means it. But he has already made dozens of promises today.</p>
+    </div>
+    <div class="col">
+      <div class="card">
+        <p class="label">By tomorrow evening</p>
+        <p style="font-size:24px;">The promise is buried in a notebook, a WhatsApp chat, and his memory.</p>
+        <p style="font-size:24px;">The customer calls at 7. The shop says tomorrow.</p>
+        <p style="font-size:24px; font-weight:700;" class="accent">The customer buys next door.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer">Memory · Stock · Follow-up</div><div class="page">02</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Who has it</p>
+  <h2>13 million shops. Dozens of promises a day.</h2>
+  <div class="grid3">
+    <div class="card"><p class="label">Primary</p><p style="font-size:24px; font-weight:700;">Kirana &amp; wholesale shopkeepers</p><p class="small muted">Take orders on WhatsApp. Sell on credit. Low digital literacy. Android-first.</p></div>
+    <div class="card"><p class="label">Secondary</p><p style="font-size:24px; font-weight:700;">The munshi</p><p class="small muted">Tracks payments, deliveries, and callbacks in a notebook or chat.</p></div>
+    <div class="card"><p class="label">Beneficiary</p><p style="font-size:24px; font-weight:700;">The customer</p><p class="small muted">Was promised a delivery. Should not have to call to find out.</p></div>
+  </div>
+  <div style="margin-top:30px;">
+    <span class="pill">~13M shops</span>
+    <span class="pill">30–50 promises/day</span>
+    <span class="pill">At least 1 missed/day</span>
+    <span class="pill">Pilot: 50 shops</span>
+  </div>
+  <p class="muted" style="margin-top:26px;">Why now: cheap Android, UPI, WhatsApp Business, Hinglish speech models, free Google Tasks/Calendar APIs.</p>
+  <div class="footer">Scale is approximate</div><div class="page">03</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">The solution</p>
+  <h2>Speak → structure → confirm → route → nudge → close.</h2>
+  <div class="row">
+    <div class="col">
+      <ol style="font-size:22px; line-height:1.55; padding-left:28px;">
+        <li>Shopkeeper speaks a promise in Hinglish.</li>
+        <li>Munshi transcribes with Wispr (browser voice in the keyless demo).</li>
+        <li>Extracts person, item, quantity, amount, due time.</li>
+        <li>Confirms: “Sharma ji · 2 kg besan · kal 5:00 pm. Sahi hai?”</li>
+        <li>“Haan” or “nahi, parso.”</li>
+        <li>Undated → Google Tasks. Timed → Google Calendar.</li>
+        <li>Customer gets a WhatsApp update.</li>
+        <li>“Ho gaya” closes the loop.</li>
+      </ol>
+    </div>
+    <div class="col">
+      <div class="card">
+        <p class="label">Voice note</p>
+        <p class="quote" style="font-size:22px;">“Sharma ji ko kal shaam paanch baje do kilo besan bhejna hai.”</p>
+        <hr style="border:0;border-top:1px solid #e8dccb;margin:18px 0;" />
+        <p class="label">Confirmation</p>
+        <p style="font-size:22px; font-weight:700;">Sharma ji · 2 kg besan</p>
+        <p style="font-size:22px;">kal, 5:00 pm</p>
+        <p style="margin-top:14px;"><span class="pill">Google Calendar</span><span class="pill">30 min reminder</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer">One loop, no typing</div><div class="page">04</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">The product</p>
+  <h2>Three tabs. One voice loop.</h2>
+  <div class="grid3">
+    <div class="card"><p class="label">Aaj</p><p style="font-size:24px; font-weight:700;">Today's promises</p><p class="small muted">Overdue first. Nearest due first. One tap to close.</p></div>
+    <div class="card"><p class="label">Vaade</p><p style="font-size:24px; font-weight:700;">All promises</p><p class="small muted">Open, done, late. The shop's memory, searchable.</p></div>
+    <div class="card"><p class="label">Stock</p><p style="font-size:24px; font-weight:700;">Stock-aware</p><p class="small muted">Reorder points. One signal creates a restock task + customer promise.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:26px;">
+    <div class="card"><p class="label">Google panel</p><p>Live Tasks + Calendar, or a demo mirror without keys.</p></div>
+    <div class="card"><p class="label">WhatsApp panel</p><p>Customer outbox with <strong>wa.me</strong> links. Cloud API optional.</p></div>
+  </div>
+  <p class="muted" style="margin-top:22px;">The app starts with no <strong>.env</strong> and no keys. Missing keys show “key not set” and fall back. Evaluators can open the port and use it.</p>
+  <div class="footer">Keyless by design</div><div class="page">05</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Why voice first</p>
+  <h2>Five seconds vs forty.</h2>
+  <div class="row" style="margin-top:10px;">
+    <div class="col">
+      <p style="font-size:30px; line-height:1.35;">The shopkeeper's hands are busy. The counter is noisy. He thinks in Hinglish, not in an English form.</p>
+      <p style="font-size:30px; line-height:1.35;">Many cannot read English comfortably.</p>
+    </div>
+    <div class="col">
+      <div class="card" style="text-align:center;">
+        <p class="label">Speak a promise</p>
+        <p class="big accent">5 sec</p>
+        <p class="label" style="margin-top:22px;">Type an English form</p>
+        <p class="big">40 sec</p>
+      </div>
+    </div>
+  </div>
+  <p style="margin-top:28px; font-size:24px;">Voice is the only input that fits the gap between two customers. It is the primary path, not a feature added on top. Typing is the fallback.</p>
+  <div class="footer">Voice-first, not voice-added</div><div class="page">06</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">The differentiator</p>
+  <h2>Stock-aware promises.</h2>
+  <div class="row">
+    <div class="col">
+      <p>A promise is only as good as the stock behind it.</p>
+      <p>A Google Sheet, Tally, or Zoho sends a low-stock signal.</p>
+      <p>Munshi creates the <strong>restock task</strong> and the <strong>customer promise</strong> together.</p>
+      <p class="muted small">One webhook in. One task out. Open at the edges.</p>
+    </div>
+    <div class="col">
+      <div class="card">
+        <p class="label">Signal</p>
+        <p style="font-size:22px;">Sugar: 2 kg · reorder at 5 kg</p>
+        <hr style="border:0;border-top:1px solid #e8dccb;margin:16px 0;" />
+        <p class="label">Restock task</p>
+        <p style="font-size:20px;">Order 10 kg sugar from Gupta Wholesale by Thursday.</p>
+        <p class="label" style="margin-top:16px;">Customer promise</p>
+        <p style="font-size:20px;">Sharma ji, 2 kg sugar Friday tak.</p>
+        <p class="label" style="margin-top:16px;">WhatsApp</p>
+        <p style="font-size:20px;">Supplier + customer, in one flow.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer">The alert is commodity. The promise is not.</div><div class="page">07</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Dependencies &amp; risks</p>
+  <h2>What can break, and what we do.</h2>
+  <table>
+    <tr><th>Dependency</th><th>Role</th><th>Risk</th><th>Fallback</th></tr>
+    <tr><td><strong>Wispr Voice API</strong></td><td>Production STT, 100+ languages</td><td>Per-minute cost; key</td><td>Browser Web Speech</td></tr>
+    <tr><td><strong>Google Tasks</strong></td><td>Undated commitments</td><td>OAuth; date-only, no reminders</td><td>Local store</td></tr>
+    <tr><td><strong>Google Calendar</strong></td><td>Timed promises + reminders</td><td>OAuth; quotas</td><td>Local store</td></tr>
+    <tr><td><strong>WhatsApp Cloud</strong></td><td>Customer nudges</td><td>Template approval; cost</td><td>Outbox + wa.me</td></tr>
+    <tr><td><strong>Hosting</strong></td><td>Live link</td><td>Free tiers sleep</td><td>Local Docker</td></tr>
+  </table>
+  <p style="margin-top:22px;"><strong>Product risk: trust.</strong> A wrong customer message is worse than no message. We confirm every promise before writing; customer messages are opt-in; we start with self-nudges.</p>
+  <div class="footer">Honest limits</div><div class="page">08</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Market</p>
+  <h2>The math.</h2>
+  <div class="grid3">
+    <div class="card"><p class="label">TAM</p><p class="big">₹3,120 Cr</p><p class="small muted">13M shops × ₹2,400/year</p></div>
+    <div class="card"><p class="label">SAM</p><p class="big">₹480 Cr</p><p class="small muted">2M digitised shops × ₹2,400/year</p></div>
+    <div class="card"><p class="label">SOM · 24 months</p><p class="big">₹12 Cr</p><p class="small muted">50,000 shops × ₹2,400/year</p></div>
+  </div>
+  <p style="margin-top:30px; font-size:24px;">Wedge: shops that already take orders on WhatsApp and sell on credit. They feel the pain daily and can pay ₹199/month.</p>
+  <p class="muted small" style="margin-top:16px;">Assumptions, not audited market data. Price ₹199/month. The pilot validates willingness to pay.</p>
+  <div class="footer">Bottom-up, not top-down</div><div class="page">09</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Go-to-market &amp; roadmap</p>
+  <h2>50 shops → 1,000.</h2>
+  <div class="row">
+    <div class="col">
+      <p class="label">First 90 days</p>
+      <ul style="font-size:20px;">
+        <li>50 shops in one locality. Owner-led onboarding. Free 30-day pilot.</li>
+        <li>2 wholesale distributor partners. Their reps onboard retailers.</li>
+        <li>Weekly “promises kept” digest on WhatsApp.</li>
+        <li>Target: 100 shops in 90 days.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <p class="label">Then</p>
+      <ul style="font-size:20px;">
+        <li>Tally / Zoho / Google Sheets connectors.</li>
+        <li>Supplier-side demand signals (opt-in).</li>
+        <li>Promise history as income proof for credit/insurance partners (consent-first).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card" style="margin-top:24px;">
+    <p class="label">Ask</p>
+    <p style="font-size:22px;">Pilot introductions to distributors and kirana clusters. ₹X to reach 1,000 shops and prove retention.</p>
+  </div>
+  <p class="muted small" style="margin-top:16px;">Honest scope: the public build is a keyless prototype. Google Tasks/Calendar writes are real behind OAuth. WhatsApp is an outbox with wa.me links; Cloud API is optional.</p>
+  <div class="footer">Munshi · vaade yaad rehte hain</div><div class="page">10</div>
+</section>
+
+</body>
+</html>

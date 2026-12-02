@@ -49,7 +49,7 @@ Open http://localhost:3000.
 | Google Tasks + Calendar live writes | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | Demo mirror; local save |
 | Wispr STT | `WISPR_API_KEY` | Browser Web Speech API |
 | WhatsApp Cloud API | `WHATSAPP_TOKEN`, `WHATSAPP_PHONE_ID` | In-app outbox + `wa.me` links |
-| LLM parser | `OPENAI_API_KEY` | Rule-based Hinglish parser |
+| LLM parser | not used in the demo | Rule-based Hinglish parser |
 
 The app never throws on a missing key. It shows "key not set" / "demo" and keeps working.
 
@@ -169,7 +169,7 @@ The next request reseeds 6 people, 6 SKUs, and demo commitments.
 ## Known limits
 
 - This is a Round 2 prototype, not a production multi-tenant service. The JSON store and a single Google token file are intentional simplifications.
-- The browser voice provider is used for the keyless demo. Wispr is the production STT provider; the adapter hook is present.
+- The browser voice provider is used for the keyless demo. The Wispr REST adapter is implemented at `POST /api/transcribe`; add `WISPR_API_KEY` to use it.
 - WhatsApp automation needs a Meta app, a phone number, and template approval. The demo uses an in-app outbox and `wa.me` links.
 - Google Tasks cannot store a time-of-day due date or a reminder. Timed promises are routed to Google Calendar.
 

@@ -111,12 +111,8 @@ export default function SettingsSheet({
           <KeyRow
             icon={<SparkIcon size={15} />}
             label="AI parser"
-            status={state.keys.llm ? "Set" : "Rule-based"}
-            note={
-              state.keys.llm
-                ? "LLM parser available."
-                : "Hinglish rule parser — no key needed."
-            }
+            status="Rule-based"
+            note="Hinglish rules, no key needed. LLM is optional in production."
           />
           <KeyRow
             icon={<WhatsAppIcon size={15} />}
